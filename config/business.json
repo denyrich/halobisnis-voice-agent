@@ -1,0 +1,64 @@
+{
+  "hours": {
+    "close": 17,
+    "closed_weekdays": [
+      6
+    ],
+    "open": 9
+  },
+  "name": "Klinik Sehat Palembang",
+  "seed_bookings": [
+    {
+      "date_offset_days": 1,
+      "hour": 10,
+      "name": "Existing patient (seed)",
+      "service": "periksa-gigi"
+    }
+  ],
+  "services": [
+    {
+      "id": "konsultasi-umum",
+      "keywords": [
+        "konsultasi",
+        "umum",
+        "general",
+        "consultation",
+        "dokter",
+        "doctor",
+        "sakit"
+      ],
+      "name_en": "general consultation",
+      "name_id": "konsultasi umum",
+      "price_idr": 150000
+    },
+    {
+      "id": "periksa-gigi",
+      "keywords": [
+        "gigi",
+        "dental",
+        "dentist",
+        "tooth",
+        "teeth"
+      ],
+      "name_en": "dental check-up",
+      "name_id": "periksa gigi",
+      "price_idr": 200000
+    },
+    {
+      "id": "fisioterapi",
+      "keywords": [
+        "fisio",
+        "fisioterapi",
+        "physio",
+        "physiotherapy",
+        "terapi",
+        "therapy"
+      ],
+      "name_en": "physiotherapy",
+      "name_id": "fisioterapi",
+      "price_idr": 250000
+    }
+  ],
+  "slot_minutes": 60,
+  "tagline": "Bilingual (Bahasa Indonesia / English) voice receptionist for Indonesian SMBs"
+}
